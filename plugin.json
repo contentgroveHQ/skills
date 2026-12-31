@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "contentgrove",
+  "version": "0.1.0",
+  "description": "Set up contentgrove for a YouTube channel, install its tracking code, manage tracking links and see which videos bring clicks, leads and revenue.",
+  "author": {
+    "name": "contentgrove",
+    "email": "support@contentgrove.io",
+    "url": "https://contentgrove.io"
+  },
+  "homepage": "https://contentgrove.io",
+  "repository": "https://github.com/contentgroveHQ/skills",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "analytics",
+    "attribution",
+    "link-tracking",
+    "conversion-tracking",
+    "creators"
+  ]
+}

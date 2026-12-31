@@ -1,0 +1,27 @@
+{
+  "name": "contentgrove",
+  "version": "0.1.0",
+  "description": "Set up contentgrove for a YouTube channel, install its tracking code, manage tracking links and see which videos bring clicks, leads and revenue.",
+  "author": {
+    "name": "contentgrove",
+    "email": "support@contentgrove.io",
+    "url": "https://contentgrove.io"
+  },
+  "homepage": "https://contentgrove.io",
+  "repository": "https://github.com/contentgroveHQ/skills",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "analytics",
+    "attribution",
+    "link-tracking",
+    "conversion-tracking",
+    "creators"
+  ],
+  "displayName": "contentgrove",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://help.contentgrove.io/ai-mcp/connect",
+  "supportUrl": "https://help.contentgrove.io",
+  "privacyPolicyUrl": "https://contentgrove.io/privacy",
+  "termsOfServiceUrl": "https://contentgrove.io/terms"
+}
