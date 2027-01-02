@@ -4,7 +4,7 @@ description: 'Set up contentgrove for a YouTube channel from start to finish, or
 license: MIT
 compatibility: Needs a connection to the contentgrove MCP server, https://app.contentgrove.io/api/mcp
 metadata:
-  version: 0.1.0
+  version: 0.1.1
 ---
 
 # Set up contentgrove
@@ -53,12 +53,15 @@ Then ask **one** message with only what is still unknown: what they sell, how pe
 
 ### 4. Make one proposal and get one yes
 
-Show a short list:
+Send one message with a short list:
 
 - **Events:** name, type, and the page or tool that triggers each one
-- **Links:** where each one leads, and for which videos
+- **Links:** where each one leads, and the titles of the videos. For more than ten videos, their number is enough.
 - **The tracking code**, if you would add it to the website's code yourself
 - **A funnel**, if there are at least two steps, counting the click on the link
+- **What you take for granted:** one line for each, such as "only people who booked reach `/thanks`"
+
+End with one question: whether to create all of this. A yes also confirms what you take for granted, so don't ask about it separately.
 
 If the person already spelled all of it out, skip the question and create it.
 
@@ -84,7 +87,7 @@ Follow the contentgrove-links skill. If it is not installed, give the person a t
 
 ### 8. Prove it with a test event
 
-Get `test_url` and `server_time` from `get_tracking_install_instructions` for the page where visitors start. The person opens `test_url` and goes on to the page that triggers the event. Then call `check_tracking_install` with that page, the `event_definition_id`, and `server_time` as `since`. Never make a real purchase or booking for a test.
+Get `test_url` and `server_time` from `get_tracking_install_instructions` for the page where visitors start. They are the same for every platform: if you don't know it, use `platform: other` and don't ask. The person opens `test_url` and goes on to the page that triggers the event. Then call `check_tracking_install` with that page, the `event_definition_id`, and `server_time` as `since`. Never make a real purchase or booking for a test.
 
 Call `get_setup_status` once more and close with what works, what is still open, who does it, and the `url` for it.
 

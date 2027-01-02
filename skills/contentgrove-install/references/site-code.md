@@ -2,7 +2,7 @@
 
 ## Find the right place
 
-1. **Make sure this is the website.** An export, a backup or a build folder is not the source. Don't edit those: say what you found and ask where the site is edited.
+1. **Make sure this is the website.** An export, a backup or a build folder is not the source. Don't edit those. You usually still see what the website is built with, so call `get_tracking_install_instructions` for that platform. Answer with three things in one message: what you found, the `placement` and all `steps` for the person to follow on the live website, and the question for its address, so that you can check it afterwards.
 2. **Several apps in one repository.** Find the one that serves the page's address, by its routes, its domain settings or its texts. If two could match, ask.
 3. **Find what every page shares:** the root layout, the base template or the single HTML file. `placement` and `steps` from `get_tracking_install_instructions` name it for the platform. Don't add the snippet page by page, and don't put it in a component that only some pages use.
 

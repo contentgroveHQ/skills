@@ -4,7 +4,7 @@ description: 'Create and manage contentgrove tracking links for YouTube videos a
 license: MIT
 compatibility: Needs a connection to the contentgrove MCP server, https://app.contentgrove.io/api/mcp
 metadata:
-  version: 0.1.0
+  version: 0.1.1
 ---
 
 # Tracking links with contentgrove
